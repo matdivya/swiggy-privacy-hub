@@ -1,0 +1,391 @@
+/* -------------------------
+   GLOBAL STYLES
+--------------------------*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f2f3f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* -------------------------
+   MOBILE CONTAINER
+--------------------------*/
+
+.mobile{
+
+    width:390px;
+    height:820px;
+
+    background:#fff;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+    position:relative;
+
+}
+
+/* -------------------------
+   PROGRESS
+--------------------------*/
+
+.progress-container{
+
+    padding:18px;
+
+    background:white;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.progress-text{
+
+    font-size:14px;
+
+    color:#555;
+
+    margin-bottom:8px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:8px;
+
+    background:#ececec;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:14%;
+
+    height:100%;
+
+    background:#FC8019;
+
+    transition:.4s;
+
+}
+
+/* -------------------------
+   SCREEN
+--------------------------*/
+
+.screen{
+
+    display:none;
+
+    padding:22px;
+
+    height:740px;
+
+    overflow-y:auto;
+
+    animation:fade .35s ease;
+
+}
+
+.active{
+
+    display:block;
+
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* -------------------------
+   CENTER
+--------------------------*/
+
+.center{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100%;
+
+    text-align:center;
+
+}
+
+/* -------------------------
+   LOGO
+--------------------------*/
+
+.logo{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+}
+
+/* -------------------------
+   TEXT
+--------------------------*/
+
+h1{
+
+    color:#FC8019;
+
+    margin-bottom:12px;
+
+    font-size:28px;
+
+}
+
+h2{
+
+    margin-bottom:20px;
+
+    color:#333;
+
+}
+
+h3{
+
+    color:#FC8019;
+
+    margin-bottom:10px;
+
+}
+
+p{
+
+    color:#666;
+
+    line-height:1.6;
+
+    margin-bottom:10px;
+
+}
+
+small{
+
+    color:#999;
+
+}
+
+/* -------------------------
+   BUTTON
+--------------------------*/
+
+button{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#FC8019;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(252,128,25,.35);
+
+}
+
+.danger{
+
+    background:#EF4444;
+
+}
+
+.danger:hover{
+
+    box-shadow:0 10px 20px rgba(239,68,68,.30);
+
+}
+
+/* -------------------------
+   CARD
+--------------------------*/
+
+.card{
+
+    background:#fafafa;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.item{
+
+    padding:12px 0;
+
+    border-bottom:1px solid #ececec;
+
+}
+
+.item:last-child{
+
+    border-bottom:none;
+
+}
+
+/* -------------------------
+   TOGGLE
+--------------------------*/
+
+.toggle{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:15px 0;
+
+    font-size:15px;
+
+}
+
+.toggle input{
+
+    width:20px;
+
+    height:20px;
+
+    accent-color:#FC8019;
+
+}
+
+/* -------------------------
+   DASHBOARD
+--------------------------*/
+
+.dashboard{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+}
+
+.box{
+
+    background:#fff7ef;
+
+    border-radius:18px;
+
+    padding:25px 15px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    color:#444;
+
+    transition:.3s;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+
+}
+
+.box:hover{
+
+    background:#FC8019;
+
+    color:white;
+
+    transform:translateY(-5px);
+
+}
+
+/* -------------------------
+   SUCCESS
+--------------------------*/
+
+.success{
+
+    font-size:90px;
+
+    margin-bottom:20px;
+
+}
+
+/* -------------------------
+   SCROLLBAR
+--------------------------*/
+
+::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ddd;
+
+    border-radius:10px;
+
+}
