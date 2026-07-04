@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Privacy Hub</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="mobile">
+
+    <!-- Progress -->
+    <div class="progress-container">
+        <div class="progress-text" id="progressText">
+            Step 1 of 7
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <!-- SCREEN 1 -->
+    <section class="screen active" id="screen1">
+
+        <div class="center">
+
+            <div class="logo">
+                🔒
+            </div>
+
+            <h1>Swiggy Privacy Hub</h1>
+
+            <p>
+                Your privacy matters.<br>
+                Let's manage your data together.
+            </p>
+
+            <button onclick="nextScreen(2)">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- SCREEN 2 -->
+
+    <section class="screen" id="screen2">
+
+        <h2>Manage Your Privacy</h2>
+
+        <div class="card">
+
+            <h3>Required Permissions</h3>
+
+            <div class="item">
+                📍 Delivery Address
+            </div>
+
+            <div class="item">
+                📞 Phone Number
+            </div>
+
+            <div class="item">
+                💳 Payment Information
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Optional Permissions</h3>
+
+            <label class="toggle">
+                Personalized Recommendations
+                <input type="checkbox" checked>
+            </label>
+
+            <label class="toggle">
+                Marketing Notifications
+                <input type="checkbox">
+            </label>
+
+            <label class="toggle">
+                Analytics
+                <input type="checkbox" checked>
+            </label>
+
+            <label class="toggle">
+                Partner Offers
+                <input type="checkbox">
+            </label>
+
+        </div>
+
+        <button onclick="nextScreen(3)">
+            Continue
+        </button>
+
+    </section>
+
+    <!-- SCREEN 3 -->
+
+    <section class="screen" id="screen3">
+
+        <h2>Why We Collect Your Data</h2>
+
+        <div class="card">
+
+            <h3>📍 Location</h3>
+
+            <p>
+                Deliver orders accurately.
+            </p>
+
+            <small>
+                Stored for 30 Days
+            </small>
+
+        </div>
+
+        <div class="card">
+
+            <h3>📞 Phone Number</h3>
+
+            <p>
+                Contact you during delivery.
+            </p>
+
+            <small>
+                Stored until account deletion.
+            </small>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🛒 Order History</h3>
+
+            <p>
+                Faster reorder & support.
+            </p>
+
+            <small>
+                Stored for 1 Year.
+            </small>
+
+        </div>
+
+        <button onclick="nextScreen(4)">
+            Continue
+        </button>
+
+    </section>
+
+    <!-- SCREEN 4 -->
+
+    <section class="screen" id="screen4">
+
+        <h2>Privacy Dashboard</h2>
+
+        <div class="dashboard">
+
+            <div class="box" onclick="nextScreen(5)">
+                My Consents
+            </div>
+
+            <div class="box">
+                Download Data
+            </div>
+
+            <div class="box">
+                Consent History
+            </div>
+
+            <div class="box" onclick="nextScreen(6)">
+                Delete My Data
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SCREEN 5 -->
+
+    <section class="screen" id="screen5">
+
+        <h2>Manage Consents</h2>
+
+        <div class="card">
+
+            <label class="toggle">
+                Personalized Recommendations
+                <input type="checkbox" checked>
+            </label>
+
+            <label class="toggle">
+                Marketing Emails
+                <input type="checkbox">
+            </label>
+
+            <label class="toggle">
+                Analytics
+                <input type="checkbox">
+            </label>
+
+            <label class="toggle">
+                Partner Sharing
+                <input type="checkbox">
+            </label>
+
+        </div>
+
+        <button onclick="nextScreen(6)">
+            Save Changes
+        </button>
+
+    </section>
+
+    <!-- SCREEN 6 -->
+
+    <section class="screen" id="screen6">
+
+        <h2>Delete Personal Data</h2>
+
+        <div class="card">
+
+            <p>
+                You can request deletion of all personal data.
+            </p>
+
+            <p>
+                Processing time: within 7 days.
+            </p>
+
+        </div>
+
+        <button class="danger" onclick="nextScreen(7)">
+            Delete My Data
+        </button>
+
+    </section>
+
+    <!-- SCREEN 7 -->
+
+    <section class="screen" id="screen7">
+
+        <div class="center">
+
+            <div class="success">
+                ✅
+            </div>
+
+            <h2>
+                Preferences Updated Successfully
+            </h2>
+
+            <p>
+                Your privacy settings have been saved.
+            </p>
+
+            <button onclick="nextScreen(1)">
+                Go Home
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
